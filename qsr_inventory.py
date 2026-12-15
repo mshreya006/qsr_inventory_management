@@ -72,6 +72,8 @@ class QSR(Inventory):
                     })
             else:
                 seen.append(t["id"])
+            if len(duplicates) != 0:
+                print("Duplicates detected")
 
         return duplicates
 
@@ -426,7 +428,7 @@ def process_inventory(csv_file, report_file):
 
         with redirect_stdout(file):
 
-            print("QSR INVENTORY MONITORING REPORT")
+            print("DAILY INVENTORY MONITORING REPORT")
             print("======================================")
 
             for item, data in inventory.items():
