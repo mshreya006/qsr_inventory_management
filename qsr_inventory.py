@@ -33,6 +33,9 @@ class Inventory:
             elif t["type"] == "OUT":
                 stock -= t["quantity"]
 
+            else:
+                print("Invalid")
+
         return stock
 
 
