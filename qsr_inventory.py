@@ -426,7 +426,7 @@ def process_inventory(csv_file, report_file):
 
         with redirect_stdout(file):
 
-            print("DAILY QSR INVENTORY MONITORING REPORT")
+            print("QSR INVENTORY MONITORING REPORT")
             print("======================================")
 
             for item, data in inventory.items():
