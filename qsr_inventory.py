@@ -69,7 +69,9 @@ class QSR(Inventory):
                     })
             else:
                 seen.append(t["id"])
-
+            if len(duplicates) != 0:
+                print("Duplicates detected")
+                
         return duplicates
 
     def detect_missing_transactions(self, expected_transactions):
