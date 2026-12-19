@@ -1,5 +1,6 @@
-DAILY QSR INVENTORY MONITORING REPORT
+DAILY INVENTORY MONITORING REPORT
 ======================================
+Duplicates detected
 
 ========== INVENTORY REPORT ==========
 Item: Cheese Slices

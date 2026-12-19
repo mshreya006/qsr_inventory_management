@@ -1,0 +1,98 @@
+DAILY INVENTORY MONITORING REPORT
+======================================
+Duplicates detected
+
+========== INVENTORY REPORT ==========
+Item: Cheese Slices
+Opening Stock: 100
+Expected Stock: 110
+Physical Stock: 130
+Mismatch: 20
+
+Status: STOCK SURPLUS
+
+Duplicate Transactions:
+T2 - OUT
+
+Possible Reasons:
+- Duplicate outgoing transaction
+
+Recommended Actions:
+- Recount the physical inventory.
+- Verify unrecorded deliveries and stock returns.
+- Check missing incoming and duplicate outgoing records.
+- Review transaction records and correct them after verification.
+
+========== INVENTORY REPORT ==========
+Item: Chicken Patties
+Opening Stock: 200
+Expected Stock: 95
+Physical Stock: 80
+Mismatch: 15
+
+Status: STOCK SHORTAGE
+
+Possible Reasons:
+- Recipe portion variation
+- Spillage or leakage
+
+Recommended Actions:
+- Recount the physical inventory.
+- Verify stock usage, wastage and supplier deliveries.
+- Check missing outgoing and duplicate incoming records.
+- Review transaction records and correct them after verification.
+
+========== INVENTORY REPORT ==========
+Item: Soft Drinks
+Opening Stock: 100
+Expected Stock: 80
+Physical Stock: 100
+Mismatch: 20
+
+Status: STOCK SURPLUS
+
+Missing Transactions:
+T12 - IN
+
+Possible Reasons:
+- Unrecorded supplier delivery
+- Missing incoming transaction
+
+Recommended Actions:
+- Recount the physical inventory.
+- Verify unrecorded deliveries and stock returns.
+- Check missing incoming and duplicate outgoing records.
+- Review transaction records and correct them after verification.
+
+========== INVENTORY REPORT ==========
+Item: Burger Buns
+Opening Stock: 150
+Expected Stock: 130
+Physical Stock: 130
+Mismatch: 0
+
+Status: STOCK MATCHED
+
+Action: No inventory correction required.
+
+========== INVENTORY REPORT ==========
+Item: French Fries
+Opening Stock: 100
+Expected Stock: 75
+Physical Stock: 75
+Mismatch: 0
+
+Status: STOCK MATCHED
+
+Action: No inventory correction required.
+
+========== INVENTORY REPORT ==========
+Item: Cooking Oil
+Opening Stock: 50
+Expected Stock: 45
+Physical Stock: 45
+Mismatch: 0
+
+Status: STOCK MATCHED
+
+Action: No inventory correction required.

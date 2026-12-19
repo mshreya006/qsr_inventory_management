@@ -3,7 +3,7 @@ import csv
 import logging
 from collections import defaultdict
 from contextlib import redirect_stdout
-
+import os
 
 # LOGGING CONFIGURATION
 logging.basicConfig(
@@ -445,14 +445,14 @@ def process_inventory(csv_file, report_file):
 
 if __name__ == "__main__":
 
+    input_file = os.getenv("INPUT_FILE", "daily_inventory.csv")
+    output_file = os.getenv("OUTPUT_FILE", "inventory_report.txt")
+
     try:
-        process_inventory(
-            "daily_inventory.csv",
-            "inventory_report.txt"
-        )
+        process_inventory(input_file, output_file)
 
     except FileNotFoundError:
-        logger.error("CSV input file not found: daily_inventory.csv")
+        logger.error("CSV input file not found: %s", input_file)
 
     except PermissionError:
         logger.error("Permission denied. Check file access.")
